@@ -1,8 +1,8 @@
 class Berth < Formula
   desc "SSH client for the terminal, built on nothing but ~/.ssh/config"
   homepage "https://github.com/axel-eck/berth"
-  url "https://github.com/axel-eck/berth/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "953517ace72b456b3ffda114625e6a14e1733fd74ed84567cf7d3ba339156b6a"
+  url "https://github.com/axel-eck/berth/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "1eddbad765a7efc92cc4ded94baa223375de9f881e019db961975c83613beb51"
   license "MIT"
   head "https://github.com/axel-eck/berth.git", branch: "main"
 
